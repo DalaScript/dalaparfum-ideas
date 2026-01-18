@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DalaParfum — Home</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <a class="brand" href="index.html">
+                    <div class="brand-badge"></div>
+                    <div>DalaParfum</div>
+                </a>
+
+                <nav class="navlinks">
+                    <a data-nav href="index.html" data-i18n="nav_home"></a>
+                    <a data-nav href="products.html" data-i18n="nav_products"></a>
+                    <a data-nav href="faq.html" data-i18n="nav_faq"></a>
+                    <a data-nav href="checkout.html" data-i18n="nav_checkout"></a>
+                </nav>
+
+                <div class="actions">
+                    <button class="pill" type="button" data-lang-toggle>EN</button>
+                    <button class="pill" type="button" data-theme-toggle>🌓</button>
+                    <button class="pill" type="button" data-open-cart>
+                        <span data-i18n="cart"></span>
+                        <span class="badge" data-cart-badge style="display:none">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1 class="h1" data-i18n="hero_title"></h1>
+            <p class="sub" data-i18n="hero_sub"></p>
+            <div class="row">
+                <a class="btn primary" href="products.html" data-i18n="cta_shop"></a>
+                <a class="btn" href="faq.html" data-i18n="cta_faq"></a>
+            </div>
+        </section>
+
+        <div class="hr"></div>
+
+        <section class="card">
+            <div class="row" style="justify-content:space-between">
+                <div>
+                    <div style="font-weight:800" data-i18n="featured"></div>
+                    <div class="small">Dior, Creed, MFK, Chanel, Tom Ford — decants</div>
+                </div>
+                <a class="btn" href="products.html" data-i18n="view"></a>
+            </div>
+
+            <div style="height:12px"></div>
+            <div class="grid cols-3" id="featuredGrid"></div>
+        </section>
+
+        <footer class="footer">
+            <div>© <span id="year"></span> DalaParfum • Demo store (HTML/CSS/JS)</div>
+        </footer>
+    </main>
+
+    <!-- CART DRAWER -->
+    <div class="drawer" data-cart-drawer>
+        <div class="drawer-panel">
+            <div class="drawer-head">
+                <div style="font-weight:800" data-i18n="cart"></div>
+                <button class="pill" type="button" data-close-cart>×</button>
+            </div>
+            <div class="drawer-body" data-cart-body></div>
+            <div class="total">
+                <div class="kicker" data-i18n="subtotal"></div>
+                <div style="font-weight:800" data-cart-subtotal>0</div>
+            </div>
+            <div class="drawer-body"
+                style="display:flex; gap:10px; justify-content:flex-end; border-top:1px solid var(--border)">
+                <a class="btn" href="products.html" data-i18n="continue_shopping"></a>
+                <a class="btn primary" href="checkout.html" data-i18n="go_checkout"></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/pages/home.js"></script>
+</body>
+
+</html>

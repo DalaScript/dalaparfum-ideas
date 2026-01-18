@@ -1,0 +1,106 @@
+.product {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: var(--space-7);
+    align-items: start;
+}
+
+.product__media {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2);
+    overflow: hidden;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.product__img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.product__content {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    padding: var(--space-5);
+    display: grid;
+    gap: var(--space-4);
+}
+
+.product__brand {
+    color: var(--muted);
+    font-size: var(--fs-1);
+    letter-spacing: .02em;
+    text-transform: uppercase;
+}
+
+.product__title {
+    font-family: ui-serif, Georgia, serif;
+    font-size: var(--fs-5);
+    margin: 0;
+}
+
+.product__desc {
+    margin: 0;
+    color: var(--muted);
+}
+
+.product__sizes {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.product__size-row {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}
+
+.product__size-btn {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text);
+    border-radius: 999px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.product__size-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.product__size-btn--active {
+    background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+}
+
+.product__price {
+    font-size: var(--fs-4);
+}
+
+.product__actions {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}
+
+.product__note {
+    color: var(--muted);
+    font-size: var(--fs-1);
+    margin: 0;
+}
+
+.product-empty {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2);
+    background: var(--surface);
+    padding: var(--space-5);
+}
+
+@media (max-width: 900px) {
+    .product {
+        grid-template-columns: 1fr;
+    }
+}

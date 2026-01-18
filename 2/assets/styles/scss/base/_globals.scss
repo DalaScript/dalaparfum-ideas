@@ -1,0 +1,14 @@
+@use './variables' as *;
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: $font;
+    background: $bg;
+    color: $text;
+    line-height: 1.45;
+}

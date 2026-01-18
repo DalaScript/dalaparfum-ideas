@@ -1,0 +1,23 @@
+.shop-controls {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-5);
+    align-items: end;
+    margin: 0 0 var(--space-6);
+}
+
+.shop-controls__filters {
+    display: grid;
+    grid-template-columns: 180px 180px;
+    gap: var(--space-4);
+}
+
+@media (max-width: 900px) {
+    .shop-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-controls__filters {
+        grid-template-columns: 1fr 1fr;
+    }
+}

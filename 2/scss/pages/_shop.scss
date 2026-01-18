@@ -1,0 +1,46 @@
+@use "../abstracts/mixins" as m;
+
+/* =========================================
+   Page: Shop
+   ========================================= */
+
+.page--shop {
+    .page-head__title {
+        font-size: var(--text-2xl);
+        font-weight: 900;
+        letter-spacing: 0.2px;
+    }
+
+    .page-head__subtitle {
+        margin-top: 10px;
+        color: var(--color-text-muted);
+        max-width: 70ch;
+    }
+
+    .shop-controls {
+        margin-top: 18px;
+        display: grid;
+        gap: 14px;
+
+        @include m.mq(md) {
+            grid-template-columns: 1fr 320px;
+            align-items: end;
+        }
+    }
+
+    .shop-controls__filters {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .shop-controls__filter--active {
+        border-color: color-mix(in srgb, var(--color-accent) 60%, var(--color-border));
+    }
+
+    .shop-note {
+        margin-top: 12px;
+        color: var(--color-text-muted);
+        font-size: var(--text-sm);
+    }
+}

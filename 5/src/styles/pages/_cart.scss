@@ -1,0 +1,105 @@
+.cart {
+    display: grid;
+    gap: var(--space-5);
+}
+
+.cart__panel {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    padding: var(--space-5);
+}
+
+.cart__empty {
+    color: var(--muted);
+    margin: 0;
+}
+
+.cart__items {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 84px 1fr auto;
+    gap: var(--space-4);
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2);
+    padding: var(--space-4);
+}
+
+.cart-item__img {
+    width: 84px;
+    height: 84px;
+    border-radius: var(--radius-1);
+    object-fit: cover;
+    border: 1px solid var(--border);
+}
+
+.cart-item__title {
+    margin: 0;
+    font-family: ui-serif, Georgia, serif;
+}
+
+.cart-item__meta {
+    color: var(--muted);
+    font-size: var(--fs-1);
+    margin: var(--space-2) 0 0;
+}
+
+.cart-item__right {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: end;
+}
+
+.cart-item__qty {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.cart-item__qty-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-1);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    cursor: pointer;
+}
+
+.cart-item__qty-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.cart-item__qty-input {
+    width: 48px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-1);
+    padding: 8px;
+    background: var(--surface);
+    color: var(--text);
+}
+
+.cart__summary {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-4);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.cart__total {
+    font-size: var(--fs-4);
+    font-family: ui-serif, Georgia, serif;
+}
+
+.cart__actions {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+}

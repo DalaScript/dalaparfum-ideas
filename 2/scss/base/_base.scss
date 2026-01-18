@@ -1,0 +1,26 @@
+/* =========================================
+   Base: Global element styling
+   ========================================= */
+
+html {
+    color-scheme: light dark;
+    /* lets the browser choose correct form control look */
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--text-md);
+}
+
+main {
+    display: block;
+}
+
+a:hover {
+    opacity: 0.92;
+}
+
+:focus-visible {
+    outline: none;
+}

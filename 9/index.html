@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DalaParfum — Home</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <div id="headerMount"></div>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <div class="card card__pad">
+                    <h1 class="h1" data-i18n="home_h1">Original branded perfume decants</h1>
+                    <p class="lead" data-i18n="home_lead">Choose 3ml / 5ml / 10ml...</p>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap">
+                        <a class="btn primary" href="shop.html" data-i18n="home_cta_shop">Browse perfumes</a>
+                        <a class="btn" href="how-to-order.html" data-i18n="home_cta_how">How it works</a>
+                    </div>
+
+                    <hr class="line" />
+
+                    <div class="grid cols-3">
+                        <div class="kpi">
+                            <strong data-i18n="kpi_1_t">Original decants</strong>
+                            <span data-i18n="kpi_1_d">Only branded fragrances</span>
+                        </div>
+                        <div class="kpi">
+                            <strong data-i18n="kpi_2_t">3 / 5 / 10 ml</strong>
+                            <span data-i18n="kpi_2_d">Convenient sizes</span>
+                        </div>
+                        <div class="kpi">
+                            <strong data-i18n="kpi_3_t">Simple checkout</strong>
+                            <span data-i18n="kpi_3_d">Fast order flow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <img src="assets/images/hero.jpg" alt="DalaParfum perfumes" />
+                </div>
+            </section>
+
+            <section style="margin-top:18px">
+                <div class="card card__pad">
+                    <div
+                        style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap">
+                        <h2 style="margin:0" data-i18n="section_featured">Featured</h2>
+                        <a class="muted" href="shop.html">View all →</a>
+                    </div>
+                    <div id="featuredGrid" class="grid cols-3" style="margin-top:14px"></div>
+                </div>
+            </section>
+
+            <section style="margin-top:18px">
+                <div class="card card__pad">
+                    <h2 style="margin:0 0 10px" data-i18n="section_trust">Why DalaParfum</h2>
+                    <div class="grid cols-3">
+                        <div class="notice">
+                            <strong data-i18n="trust_1_t">Authenticity-first</strong>
+                            <p class="muted" style="margin:8px 0 0" data-i18n="trust_1_d">We explain process...</p>
+                        </div>
+                        <div class="notice">
+                            <strong data-i18n="trust_2_t">Clean selection</strong>
+                            <p class="muted" style="margin:8px 0 0" data-i18n="trust_2_d">Curated list...</p>
+                        </div>
+                        <div class="notice">
+                            <strong data-i18n="trust_3_t">Support</strong>
+                            <p class="muted" style="margin:8px 0 0" data-i18n="trust_3_d">Quick messaging...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="footerMount"></div>
+
+    <script type="module" src="js/app.js"></script>
+    <script type="module">
+        import { PRODUCTS } from "./js/data.js";
+        import { getLang, t } from "./js/ui.js";
+
+        const grid = document.getElementById("featuredGrid");
+        const lang = getLang();
+        const featured = PRODUCTS.slice(0, 3);
+
+        grid.innerHTML = featured.map(p => {
+            const minPrice = Math.min(...Object.values(p.priceBySize));
+            return `
+        <article class="card product-card">
+          <a class="product-card__img" href="product.html?id=${encodeURIComponent(p.id)}">
+            <img src="${p.images[0]}" alt="${p.brand} ${p.name[lang]}">
+          </a>
+          <div class="product-card__body">
+            <h3 class="product-card__title">${p.brand} — ${p.name[lang]}</h3>
+            <p class="product-card__meta">${p.short[lang]}</p>
+            <div class="product-card__row">
+              <span class="price">From ${minPrice}₾</span>
+              <span class="chip">${p.family}</span>
+            </div>
+          </div>
+        </article>
+      `;
+        }).join("");
+    </script>
+</body>
+
+</html>

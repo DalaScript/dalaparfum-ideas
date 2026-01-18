@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ka" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DalaParfum — Original Designer Fragrances by the ml</title>
+    <meta name="description"
+        content="Original branded perfumes in 3ml, 5ml, 10ml sizes. Order via WhatsApp. Georgia." />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Top bar -->
+    <header class="header">
+        <div class="container header__inner">
+            <a class="brand" href="#">
+                <span class="brand__mark">D</span>
+                <span class="brand__name">DalaParfum</span>
+            </a>
+
+            <nav class="nav" aria-label="Primary">
+                <a class="nav__link" href="#shop" data-i18n="nav_shop">Shop</a>
+                <a class="nav__link" href="#how" data-i18n="nav_how">How it works</a>
+                <a class="nav__link" href="#delivery" data-i18n="nav_delivery">Delivery</a>
+                <a class="nav__link" href="#faq" data-i18n="nav_faq">FAQ</a>
+                <a class="nav__link" href="#about" data-i18n="nav_about">About</a>
+                <a class="nav__link" href="#contact" data-i18n="nav_contact">Contact</a>
+            </nav>
+
+            <div class="controls">
+                <button class="btn btn--ghost" id="langToggle" type="button" aria-label="Toggle language">
+                    <span class="pill" id="langPill">KA</span>
+                </button>
+
+                <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Toggle theme">
+                    <span class="pill" id="themePill">Dark</span>
+                </button>
+
+                <button class="btn btn--ghost" id="cartToggle" type="button" aria-label="Open cart">
+                    <span data-i18n="cart_btn">Cart</span>
+                    <span class="pill" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__copy">
+                    <h1 class="h1" data-i18n="hero_title">
+                        სრულიად ორიგინალური ბრენდული სუნამოები — მილილიტრებით
+                    </h1>
+                    <p class="lead" data-i18n="hero_subtitle">
+                        გამოცადე პრემიუმ სუნამოები 3ml, 5ml და 10ml ფორმატებში. შეკვეთა WhatsApp-ით საქართველოში.
+                    </p>
+
+                    <div class="hero__cta">
+                        <a class="btn btn--primary" href="#shop" data-i18n="cta_shop">შოპი</a>
+                        <a class="btn btn--secondary" href="#how" data-i18n="cta_how">როგორ მუშაობს</a>
+                    </div>
+
+                    <div class="trust">
+                        <div class="trust__item" data-i18n="trust_1">100% ორიგინალური</div>
+                        <div class="trust__dot" aria-hidden="true"></div>
+                        <div class="trust__item" data-i18n="trust_2">სუფთა დეკანტირება</div>
+                        <div class="trust__dot" aria-hidden="true"></div>
+                        <div class="trust__item" data-i18n="trust_3">გადახდა მიწოდებისას / გადარიცხვა</div>
+                    </div>
+                </div>
+
+                <div class="hero__panel" aria-hidden="true">
+                    <div class="hero__glow"></div>
+                    <div class="hero__card">
+                        <div class="hero__cardTop">
+                            <span class="chip">3ml</span>
+                            <span class="chip">5ml</span>
+                            <span class="chip">10ml</span>
+                        </div>
+                        <div class="hero__cardMid">
+                            <div class="mockBottle"></div>
+                            <div class="mockLines">
+                                <div class="line w80"></div>
+                                <div class="line w60"></div>
+                                <div class="line w40"></div>
+                            </div>
+                        </div>
+                        <div class="hero__cardBottom">
+                            <span class="muted" data-i18n="hero_card_note">Minimal luxury experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section" id="how">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="how_title">როგორ მუშაობს</h2>
+                    <p class="muted" data-i18n="how_subtitle">
+                        სამი მარტივი ნაბიჯი — სწრაფი, მკაფიო, და კომფორტული.
+                    </p>
+                </div>
+
+                <div class="grid grid--3">
+                    <div class="card">
+                        <div class="card__icon">01</div>
+                        <h3 class="h3" data-i18n="how_1_title">აირჩიე სუნამო</h3>
+                        <p class="muted" data-i18n="how_1_text">აირჩიე მამაკაცის ან ქალის კატეგორიიდან.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">02</div>
+                        <h3 class="h3" data-i18n="how_2_title">აირჩიე ზომა</h3>
+                        <p class="muted" data-i18n="how_2_text">3ml, 5ml ან 10ml — ფასი ავტომატურად იცვლება.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">03</div>
+                        <h3 class="h3" data-i18n="how_3_title">შეკვეთა WhatsApp-ით</h3>
+                        <p class="muted" data-i18n="how_3_text">ერთი კლიკით გაიხსნება WhatsApp მზად შეტყობინებით.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Delivery & Payment -->
+        <section class="section" id="delivery">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="delivery_title">მიწოდება და გადახდა</h2>
+                    <p class="muted" data-i18n="delivery_subtitle">მიწოდება საქართველოს მასშტაბით. გადახდა — მიწოდებისას
+                        ან საბანკო გადარიცხვით.</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <div class="card">
+                        <div class="card__icon">⟡</div>
+                        <h3 class="h3" data-i18n="delivery_1_title">მიწოდება</h3>
+                        <p class="muted" data-i18n="delivery_1_text">თბილისი და რეგიონები — საშუალოდ 1–3 დღე (ქალაქის
+                            მიხედვით).</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">⟡</div>
+                        <h3 class="h3" data-i18n="delivery_2_title">მიწოდების ფასი</h3>
+                        <p class="muted" data-i18n="delivery_2_text">მიწოდების ფასი დასაზუსტებელია და დამოკიდებულია
+                            ქალაქზე.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">⟡</div>
+                        <h3 class="h3" data-i18n="delivery_3_title">გადახდა</h3>
+                        <p class="muted" data-i18n="delivery_3_text">გადახდა შესაძლებელია მიწოდებისას (COD) ან საბანკო
+                            გადარიცხვით.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Authenticity & Process -->
+        <section class="section" id="trust">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="trust_title">ავთენტურობა და პროცესი</h2>
+                    <p class="muted" data-i18n="trust_subtitle">მინიმალური, სუფთა და გამჭვირვალე პროცესი — როგორც უნდა
+                        იყოს პრემიუმ სუნამოზე.</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <div class="card">
+                        <div class="card__icon">01</div>
+                        <h3 class="h3" data-i18n="trust_1_title">100% ორიგინალი</h3>
+                        <p class="muted" data-i18n="trust_1_text">ვყიდით მხოლოდ ორიგინალურ ბრენდულ სუნამოებს. არაფერია
+                            “ინსპირირებული” ან “კლონი”.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">02</div>
+                        <h3 class="h3" data-i18n="trust_2_title">სუფთა დეკანტირება</h3>
+                        <p class="muted" data-i18n="trust_2_text">დეკანტირება ხდება სუფთა გარემოში, ისე რომ არ შეიცვალოს
+                            არომატი და ხარისხი.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card__icon">03</div>
+                        <h3 class="h3" data-i18n="trust_3_title">კომფორტული ზომები</h3>
+                        <p class="muted" data-i18n="trust_3_text">3ml, 5ml და 10ml — იდეალურია ტესტისთვის,
+                            მოგზაურობისთვის და ყოველდღიური ჩანთისთვის.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Shop -->
+        <section class="section" id="shop">
+            <div class="container">
+                <div class="section__head section__head--row">
+                    <div>
+                        <h2 class="h2" data-i18n="shop_title">კოლექცია</h2>
+                        <p class="muted" data-i18n="shop_subtitle">შერჩეული 7 სუნამო — მალე დაემატება მეტი.</p>
+                    </div>
+
+                    <div class="segmented" role="tablist" aria-label="Category filter">
+                        <button class="segmented__btn is-active" type="button" data-filter="all" role="tab"
+                            aria-selected="true" data-i18n="filter_all">All</button>
+                        <button class="segmented__btn" type="button" data-filter="men" role="tab" aria-selected="false"
+                            data-i18n="filter_men">Men</button>
+                        <button class="segmented__btn" type="button" data-filter="women" role="tab"
+                            aria-selected="false" data-i18n="filter_women">Women</button>
+                    </div>
+                </div>
+
+                <div class="products" id="productsGrid" aria-live="polite"></div>
+            </div>
+        </section>
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="faq_title">FAQ</h2>
+                    <p class="muted" data-i18n="faq_subtitle">ხშირად დასმული კითხვები — მოკლედ და გასაგებად.</p>
+                </div>
+
+                <div class="faq">
+                    <details class="faq__item">
+                        <summary class="faq__q" data-i18n="faq_q1">რა არის “დეკანტი”?</summary>
+                        <div class="faq__a muted" data-i18n="faq_a1">დეკანტი არის ორიგინალური სუნამოს მცირე მოცულობა
+                            (3/5/10ml), რომელიც გადაისხმება პატარა ფლაკონში ტესტისა და მოხმარების კომფორტისთვის.</div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q" data-i18n="faq_q2">რამდენ ხანს მეყოფა 3ml/5ml/10ml?</summary>
+                        <div class="faq__a muted" data-i18n="faq_a2">ეს დამოკიდებულია რამდენჯერ იხმარ. საშუალოდ: 3ml ≈
+                            30–40 შესხურება, 5ml ≈ 50–70, 10ml ≈ 100–140.</div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q" data-i18n="faq_q3">სუნამოები ნამდვილად ორიგინალია?</summary>
+                        <div class="faq__a muted" data-i18n="faq_a3">დიახ. DalaParfum ყიდის მხოლოდ ორიგინალურ ბრენდულ
+                            სუნამოებს. თუ გჭირდება, შეგვიძლია მოგაწოდოთ დამატებითი ფოტო/ინფორმაცია.</div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q" data-i18n="faq_q4">როგორ ვიხდი?</summary>
+                        <div class="faq__a muted" data-i18n="faq_a4">შეგიძლია გადაიხადო მიწოდებისას (COD) ან საბანკო
+                            გადარიცხვით. გადარიცხვისას დანიშნულებაში მიუთითე შეკვეთის კოდი.</div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q" data-i18n="faq_q5">მიწოდება როგორ მუშაობს?</summary>
+                        <div class="faq__a muted" data-i18n="faq_a5">მიწოდება არის საქართველოს მასშტაბით. დრო საშუალოდ
+                            1–3 დღეა ქალაქის მიხედვით. მიწოდების ფასი დადასტურდება შეკვეთის შემდეგ.</div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="about_title">DalaParfum შესახებ</h2>
+                    <p class="muted" data-i18n="about_text">
+                        DalaParfum გთავაზობს 100% ორიგინალურ ბრენდულ სუნამოებს დეკანტის ფორმატში — 3ml/5ml/10ml.
+                        იდეალურია გამოცდისთვის, მოგზაურობისთვის და ყოველდღიური გამოყენებისთვის.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="h2" data-i18n="contact_title">კონტაქტი</h2>
+                    <p class="muted" data-i18n="contact_subtitle">შეკვეთები — WhatsApp. სოციალური ქსელები — ქვემოთ.</p>
+                </div>
+
+                <div class="contactCard">
+                    <div>
+                        <div class="label" data-i18n="whatsapp_label">WhatsApp ნომერი</div>
+                        <div class="value" id="waNumberText">+995XXXXXXXXX</div>
+                        <div class="muted small" data-i18n="whatsapp_hint">
+                            ჩაანაცვლე +995XXXXXXXXX შენი ნომრით (js/main.js-ში).
+                        </div>
+                    </div>
+                    <a class="btn btn--primary" id="waMainBtn" href="#" target="_blank" rel="noopener"
+                        data-i18n="whatsapp_cta">
+                        მიწერე WhatsApp-ზე
+                    </a>
+                </div>
+
+                <footer class="footer">
+                    <div class="muted small">© <span id="year"></span> DalaParfum</div>
+                    <div class="footer__links">
+                        <a class="footer__link" href="#" aria-label="Instagram">Instagram</a>
+                        <a class="footer__link" href="#" aria-label="TikTok">TikTok</a>
+                        <a class="footer__link" href="#" aria-label="Facebook">Facebook</a>
+                    </div>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product modal -->
+    <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__backdrop" data-close="true"></div>
+        <div class="modal__panel" role="document" aria-label="Product details">
+            <button class="modal__close" type="button" id="modalCloseBtn" aria-label="Close">×</button>
+
+            <div class="modal__content">
+                <div class="modal__imageWrap">
+                    <img class="modal__image" id="modalImage" alt="" />
+                </div>
+
+                <div class="modal__info">
+                    <div class="modal__top">
+                        <div class="kicker" id="modalGender"></div>
+                        <h3 class="h2 modal__title" id="modalTitle"></h3>
+                        <div class="muted" id="modalBrand"></div>
+                    </div>
+
+                    <div class="modal__block">
+                        <div class="label" data-i18n="size_label">ზომა</div>
+                        <div class="sizeRow" id="sizeRow"></div>
+                    </div>
+
+                    <div class="modal__block">
+                        <div class="label" data-i18n="price_label">ფასი</div>
+                        <div class="price">
+                            <span id="modalPrice">—</span> <span class="muted">GEL</span>
+                        </div>
+                    </div>
+
+                    <div class="modal__actions">
+                        <a class="btn btn--primary" id="waOrderBtn" href="#" target="_blank" rel="noopener"
+                            data-i18n="order_whatsapp">
+                            შეკვეთა WhatsApp-ით
+                        </a>
+                        <button class="btn btn--secondary" type="button" data-close="true" data-i18n="close_btn">
+                            დახურვა
+                        </button>
+                    </div>
+
+                    <div class="fineprint" data-i18n="fineprint">
+                        მიწოდება საქართველოში. გადახდა: მიწოდებისას ან საბანკო გადარიცხვით.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <aside class="drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer__backdrop" data-close="true"></div>
+        <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Cart">
+            <div class="drawer__head">
+                <div>
+                    <div class="label" data-i18n="cart_title">Cart</div>
+                    <div class="value"><span id="cartItemsCount">0</span> <span data-i18n="cart_items">items</span>
+                    </div>
+                </div>
+                <button class="btn btn--ghost" type="button" data-close="true" aria-label="Close cart">×</button>
+            </div>
+
+            <div class="drawer__body" id="cartItems"></div>
+
+            <div class="drawer__footer">
+                <div class="totals">
+                    <div class="totals__row">
+                        <span class="muted" data-i18n="subtotal">Subtotal</span>
+                        <span class="value"><span id="cartSubtotal">0</span> GEL</span>
+                    </div>
+                    <div class="totals__row">
+                        <span class="muted" data-i18n="delivery_fee">Delivery</span>
+                        <span class="muted" data-i18n="delivery_tbd">TBD (by city)</span>
+                    </div>
+                </div>
+
+                <div class="drawer__actions">
+                    <button class="btn btn--secondary" type="button" id="clearCartBtn"
+                        data-i18n="clear_cart">Clear</button>
+                    <button class="btn btn--primary" type="button" id="checkoutBtn"
+                        data-i18n="checkout">Checkout</button>
+                </div>
+
+                <div class="fineprint" data-i18n="cart_note">
+                    Delivery across Georgia. Delivery fee confirmed after you send the order.
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__backdrop" data-close="true"></div>
+        <div class="modal__panel" role="document" aria-label="Checkout">
+            <button class="modal__close" type="button" data-close="true" aria-label="Close">×</button>
+
+            <div class="modal__content" style="grid-template-columns: 1fr;">
+                <div class="modal__info">
+                    <div class="modal__top">
+                        <div class="kicker" data-i18n="checkout_kicker">Checkout</div>
+                        <h3 class="h2 modal__title" data-i18n="checkout_title">Your details</h3>
+                        <div class="muted" data-i18n="checkout_subtitle">We will create an order ID and send it to
+                            WhatsApp.</div>
+                    </div>
+
+                    <form class="form" id="checkoutForm">
+                        <div class="form__row">
+                            <label class="label" for="fullName" data-i18n="full_name">Full name</label>
+                            <input class="input" id="fullName" name="fullName" type="text" required
+                                autocomplete="name" />
+                        </div>
+
+                        <div class="form__row">
+                            <label class="label" for="phone" data-i18n="phone">Phone</label>
+                            <input class="input" id="phone" name="phone" type="tel" required autocomplete="tel"
+                                placeholder="+9955..." />
+                        </div>
+
+                        <div class="form__row">
+                            <label class="label" for="city" data-i18n="city">City</label>
+                            <input class="input" id="city" name="city" type="text" required />
+                        </div>
+
+                        <div class="form__row">
+                            <label class="label" for="address" data-i18n="address">Address</label>
+                            <textarea class="input" id="address" name="address" rows="3" required></textarea>
+                        </div>
+
+                        <div class="form__row">
+                            <div class="totals__row" style="justify-content: space-between;">
+                                <span class="muted" data-i18n="order_total">Order total</span>
+                                <span class="value"><span id="checkoutTotal">0</span> GEL</span>
+                            </div>
+                            <div class="muted small" data-i18n="delivery_tbd_note">Delivery fee is confirmed by city
+                                after you place the order.</div>
+                        </div>
+
+                        <div class="modal__actions">
+                            <button class="btn btn--primary" type="submit" id="placeOrderBtn" data-i18n="place_order">
+                                Place order via WhatsApp
+                            </button>
+                            <button class="btn btn--secondary" type="button" data-close="true"
+                                data-i18n="close_btn">Close</button>
+                        </div>
+                    </form>
+
+                    <div class="fineprint" data-i18n="reserve_note">
+                        We reserve the order for 6 hours for payment confirmation (bank transfer/COD).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

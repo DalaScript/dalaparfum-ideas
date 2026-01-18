@@ -1,0 +1,93 @@
+@use '../base/variables' as *;
+
+.header {
+    border-bottom: 1px solid $border;
+    padding: 14px 0;
+
+    background: color-mix(in srgb, $bg 92%, transparent);
+    backdrop-filter: blur(12px);
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 50;
+}
+
+.brand {
+    min-width: 180px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &__mark {
+        border: 1px solid $border;
+        width: 34px;
+        height: 34px;
+        border-radius: 12px;
+
+        background: $accent2;
+
+        display: grid;
+        place-items: center;
+
+        font-weight: 700;
+    }
+
+    &__name {
+        font-weight: 650;
+        letter-spacing: .2px;
+    }
+}
+
+.nav {
+    margin-left: auto;
+
+    display: none;
+
+    &__list {
+        display: flex;
+        gap: 18px;
+    }
+
+    &__link {
+        font-size: 14px;
+        color: $muted;
+    }
+
+    &__link:hover {
+        color: $text;
+    }
+}
+
+.controls {
+    margin-left: auto;
+
+    display: flex;
+    gap: 10px;
+}
+
+.pill {
+    border: 1px solid $border;
+    padding: 4px 10px;
+    border-radius: 999px;
+
+    background: $accent2;
+
+    font-size: 12px;
+    color: $muted;
+}
+
+@media (min-width: 860px) {
+    .nav {
+        display: flex;
+    }
+
+    .controls {
+        margin-left: 0;
+    }
+}

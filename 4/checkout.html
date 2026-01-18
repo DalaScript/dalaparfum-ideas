@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ka" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>შეკვეთა - DalaParfum</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link href="https://fonts.bunny.net/css?family=inter:300,400,500,600" rel="stylesheet" />
+</head>
+
+<body class="page">
+    <!-- Header (Same as other pages) -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="./index.html" class="logo header__logo">DalaParfum</a>
+            <nav class="nav header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="./index.html" data-key="common.home">მთავარი</a>
+                    </li>
+                    <li class="nav__item"><a class="nav__link" href="./products.html"
+                            data-key="common.products">პროდუქტები</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#" data-key="common.contact">კონტაქტი</a></li>
+                </ul>
+            </nav>
+            <div class="controls header__controls">
+                <div class="language-switcher controls__item">
+                    <button class="language-switcher__btn" id="langToggle" aria-label="Change language">
+                        <span class="language-switcher__text" data-lang="ka">GE</span>
+                        <span class="language-switcher__text" data-lang="en">EN</span>
+                    </button>
+                </div>
+                <div class="theme-switcher controls__item">
+                    <button class="theme-switcher__btn" id="themeToggle" aria-label="Toggle dark mode">
+                        <svg class="theme-switcher__icon theme-switcher__icon--sun" width="20" height="20"
+                            viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                        <svg class="theme-switcher__icon theme-switcher__icon--moon" width="20" height="20"
+                            viewBox="0 0 24 24">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="cart controls__item">
+                    <a href="./checkout.html" class="cart__link" aria-label="Shopping cart">
+                        <svg class="cart__icon" width="22" height="22" viewBox="0 0 24 24">
+                            <circle cx="9" cy="21" r="1" />
+                            <circle cx="20" cy="21" r="1" />
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                        </svg>
+                        <span class="cart__count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Checkout Content -->
+    <main class="main">
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Left Column: Order Summary -->
+                <section class="order-summary">
+                    <h2 class="order-summary__title">თქვენი შეკვეთა</h2>
+
+                    <!-- Empty Cart Message -->
+                    <div class="order-summary__empty" id="cartEmpty">
+                        <p>კალათა ცარიელია</p>
+                        <a href="./products.html" class="btn btn--primary">პროდუქტების ნახვა</a>
+                    </div>
+
+                    <!-- Cart Items (Hidden when empty) -->
+                    <div class="order-summary__items" id="cartNotEmpty" style="display: none;">
+                        <div class="cart-items" id="cartItems">
+                            <!-- Cart items will be inserted here by JavaScript -->
+                        </div>
+
+                        <div class="order-summary__total">
+                            <div class="order-summary__total-row">
+                                <span>ჯამი:</span>
+                                <span id="cartTotal">0</span> GEL
+                            </div>
+                            <div class="order-summary__total-row">
+                                <span>მიწოდება:</span>
+                                <span>TBD (ქალაქის მიხედვით)</span>
+                            </div>
+                            <div class="order-summary__total-row order-summary__total-row--main">
+                                <span>სულ:</span>
+                                <span id="cartTotalWithDelivery">0</span> GEL (+ delivery)
+                            </div>
+                        </div>
+
+                        <div class="order-summary__note">
+                            <p><strong>მნიშვნელოვანი:</strong> შეკვეთის დასრულების შემდეგ, მიუთითეთ შეკვეთის კოდი
+                                გადარიცხვის დანიშნულებაში.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Right Column: Checkout Form -->
+                <section class="checkout-form">
+                    <!-- Progress Steps -->
+                    <div class="checkout-steps">
+                        <div class="checkout-step checkout-step--active" data-step="1">
+                            <div class="checkout-step__number">1</div>
+                            <div class="checkout-step__label">მიწოდების ინფორმაცია</div>
+                        </div>
+                        <div class="checkout-step" data-step="2">
+                            <div class="checkout-step__number">2</div>
+                            <div class="checkout-step__label">შეკვეთის დასრულება</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Delivery Information -->
+                    <form id="deliveryForm" class="checkout-form__step checkout-form__step--active" data-step="1">
+                        <h3 class="checkout-form__title">მიწოდების ინფორმაცია</h3>
+
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">სახელი და გვარი *</label>
+                            <input type="text" id="fullName" name="fullName" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">ტელეფონის ნომერი *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required
+                                placeholder="+9955XXXXXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="city" class="form-label">ქალაქი *</label>
+                            <select id="city" name="city" class="form-select" required>
+                                <option value="">აირჩიეთ ქალაქი</option>
+                                <option value="tbilisi">თბილისი</option>
+                                <option value="batumi">ბათუმი</option>
+                                <option value="kutaisi">ქუთაისი</option>
+                                <option value="rustavi">რუსთავი</option>
+                                <option value="gori">გორი</option>
+                                <option value="zugdidi">ზუგდიდი</option>
+                                <option value="poti">ფოთი</option>
+                                <option value="akhaltsikhe">ახალციხე</option>
+                                <option value="other">სხვა</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address" class="form-label">მისამართი *</label>
+                            <textarea id="address" name="address" class="form-textarea" rows="3" required
+                                placeholder="ქუჩა, სახლი, ბინა..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes" class="form-label">დამატებითი შენიშვნები (არასავალდებულო)</label>
+                            <textarea id="notes" name="notes" class="form-textarea" rows="2"
+                                placeholder="მაგ: შეკვეთის დრო, კონკრეტული სურვილები..."></textarea>
+                        </div>
+
+                        <div class="checkout-form__actions">
+                            <a href="./products.html" class="btn btn--secondary">პროდუქტების ნახვა</a>
+                            <button type="button" class="btn btn--primary" id="nextStepBtn" disabled>გაგრძელება</button>
+                        </div>
+                    </form>
+
+                    <!-- Step 2: Order Completion -->
+                    <div id="orderCompleteStep" class="checkout-form__step" data-step="2" style="display: none;">
+                        <h3 class="checkout-form__title">შეკვეთის დასრულება</h3>
+
+                        <div class="order-review">
+                            <div class="order-review__section">
+                                <h4 class="order-review__title">მიწოდების დეტალები</h4>
+                                <div class="order-review__content" id="reviewDelivery">
+                                    <!-- Delivery info will be inserted here -->
+                                </div>
+                            </div>
+
+                            <div class="order-review__section">
+                                <h4 class="order-review__title">შეკვეთის რეზიუმე</h4>
+                                <div class="order-review__content" id="reviewOrder">
+                                    <!-- Order summary will be inserted here -->
+                                </div>
+                            </div>
+
+                            <div class="order-review__section">
+                                <h4 class="order-review__title">შეკვეთის კოდი</h4>
+                                <div class="order-review__code">
+                                    <code id="orderCode">DP-20260110-0127-9421</code>
+                                    <p class="order-review__note">გთხოვთ, გადარიცხვის დანიშნულებაში მიუთითოთ ეს კოდი.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="platform-selection">
+                            <h4 class="platform-selection__title">აირჩიეთ შეკვეთის გაგზავნის მეთოდი</h4>
+                            <p class="platform-selection__subtitle">შეკვეთის დასასრულებლად, გადახედეთ ინფორმაციას და
+                                გაგზავნეთ შერჩეულ პლატფორმაზე.</p>
+
+                            <div class="platform-options">
+                                <button class="platform-option" data-platform="whatsapp">
+                                    <div class="platform-option__icon">WhatsApp</div>
+                                    <div class="platform-option__info">
+                                        <div class="platform-option__name">WhatsApp</div>
+                                        <div class="platform-option__desc">გაგზავნა WhatsApp-ზე</div>
+                                    </div>
+                                </button>
+
+                                <button class="platform-option" data-platform="facebook">
+                                    <div class="platform-option__icon">FB</div>
+                                    <div class="platform-option__info">
+                                        <div class="platform-option__name">Facebook</div>
+                                        <div class="platform-option__desc">გაგზავნა Facebook Messenger-ზე</div>
+                                    </div>
+                                </button>
+
+                                <button class="platform-option" data-platform="instagram">
+                                    <div class="platform-option__icon">IG</div>
+                                    <div class="platform-option__info">
+                                        <div class="platform-option__name">Instagram</div>
+                                        <div class="platform-option__desc">გაგზავნა Instagram Direct-ზე</div>
+                                    </div>
+                                </button>
+                            </div>
+
+                            <div class="platform-preview">
+                                <h5 class="platform-preview__title">შეკვეთის ტექსტი:</h5>
+                                <div class="platform-preview__content">
+                                    <pre id="orderMessage"></pre>
+                                </div>
+                                <div class="platform-preview__actions">
+                                    <button class="btn btn--secondary" id="copyOrderBtn">ტექსტის კოპირება</button>
+                                    <button class="btn btn--primary" id="sendOrderBtn" disabled>გაგზავნა <span
+                                            id="selectedPlatform"></span>-ზე</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="checkout-form__actions">
+                            <button type="button" class="btn btn--secondary" id="prevStepBtn">უკან დაბრუნება</button>
+                            <button type="button" class="btn btn--text" id="newOrderBtn">ახალი შეკვეთა</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Same as other pages) -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__copyright">&copy; <span id="currentYear">2024</span> DalaParfum. <span
+                    data-key="site.copyright">ყველა უფლება დაცულია.</span></p>
+            <div class="footer__social">
+                <a href="#" class="footer__social-link" data-key="checkout.whatsapp">WhatsApp</a>
+                <a href="#" class="footer__social-link" data-key="checkout.facebook">Facebook</a>
+                <a href="#" class="footer__social-link" data-key="checkout.instagram">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./js/theme-switcher.js"></script>
+    <script src="./js/language-switcher.js"></script>
+    <script src="./js/cart.js"></script>
+    <script src="./js/checkout.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/lang-detection.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+@use "../abstracts/mixins" as m;
+
+/* =========================================
+   Layout: Header (BEM: header, header__*)
+   ========================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 72px;
+    gap: 16px;
+}
+
+.header__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header__logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.header__title {
+    font-size: var(--text-lg);
+    letter-spacing: 0.2px;
+    font-weight: 700;
+}
+
+.header__nav {
+    display: none;
+    gap: 18px;
+    align-items: center;
+
+    @include m.mq(md) {
+        display: flex;
+    }
+}
+
+.header__link {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+}
+
+.header__link--active {
+    color: var(--color-text);
+}
+
+.header__controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

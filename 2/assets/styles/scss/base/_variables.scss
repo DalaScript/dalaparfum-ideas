@@ -1,0 +1,61 @@
+:root {
+    /* Deep Navy Dark */
+    --bg: #070A12;
+    --panel: #0D1220;
+    --panel2: #10182B;
+
+    --text: #F2F5FF;
+    --muted: rgba(242, 245, 255, .74);
+    --muted2: rgba(242, 245, 255, .58);
+
+    --border: rgba(242, 245, 255, .10);
+
+    /* Silver accent */
+    --accent: #C9CDD7;
+    --accent2: rgba(201, 205, 215, .14);
+
+    --shadow: 0 18px 50px rgba(0, 0, 0, .55);
+    --radius: 18px;
+    --radius2: 24px;
+    --max: 1120px;
+    --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+}
+
+html[data-theme="light"] {
+    /* Clean cool light */
+    --bg: #FBFCFF;
+    --panel: #FFFFFF;
+    --panel2: #FFFFFF;
+
+    --text: #0B1020;
+    --muted: rgba(11, 16, 32, .70);
+    --muted2: rgba(11, 16, 32, .55);
+
+    --border: rgba(11, 16, 32, .10);
+
+    /* Deep navy accent in light mode */
+    --accent: #0B1020;
+    --accent2: rgba(11, 16, 32, .08);
+
+    --shadow: 0 18px 50px rgba(0, 0, 0, .08);
+}
+
+$bg: var(--bg);
+$panel: var(--panel);
+$panel2: var(--panel2);
+
+$text: var(--text);
+$muted: var(--muted);
+$muted2: var(--muted2);
+
+$border: var(--border);
+
+/* Silver accent */
+$accent: var(--accent);
+$accent2: var(--accent2);
+
+$shadow: var(--shadow);
+$radius: var(--radius);
+$radius2: var(--radius2);
+$max: var(--max);
+$font: var(--font);

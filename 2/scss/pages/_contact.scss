@@ -1,0 +1,39 @@
+@use "../abstracts/mixins" as m;
+
+/* =========================================
+   Page: Contact
+   ========================================= */
+
+.page--contact {
+    .page-head__title {
+        font-size: var(--text-2xl);
+        font-weight: 900;
+        letter-spacing: 0.2px;
+    }
+
+    .page-head__subtitle {
+        margin-top: 10px;
+        color: var(--color-text-muted);
+        max-width: 70ch;
+    }
+
+    .section-title {
+        font-size: var(--text-xl);
+        font-weight: 900;
+        margin-bottom: 16px;
+    }
+
+    .contact__follow {
+        margin-top: 22px;
+    }
+
+    .contact__social {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .muted {
+        color: var(--color-text-muted);
+    }
+}

@@ -1,0 +1,360 @@
+{
+    "site": {
+        "title": {
+            "ka": "DalaParfum - ორიგინალური სუნამოები მილილიტრებად",
+            "en": "DalaParfum - Original Perfumes by the Milliliter"
+        },
+        "copyright": {
+            "ka": "ყველა უფლება დაცულია.",
+            "en": "All rights reserved."
+        }
+    },
+    "common": {
+        "home": {
+            "ka": "მთავარი",
+            "en": "Home"
+        },
+        "products": {
+            "ka": "პროდუქტები",
+            "en": "Products"
+        },
+        "contact": {
+            "ka": "კონტაქტი",
+            "en": "Contact"
+        },
+        "cart": {
+            "ka": "კალათაში",
+            "en": "Add to Cart"
+        },
+        "added": {
+            "ka": "დამატებული",
+            "en": "Added"
+        },
+        "loading": {
+            "ka": "იტვირთება...",
+            "en": "Loading..."
+        },
+        "notFound": {
+            "ka": "არ მოიძებნა",
+            "en": "Not Found"
+        },
+        "viewProducts": {
+            "ka": "პროდუქტების ნახვა",
+            "en": "View Products"
+        },
+        "continue": {
+            "ka": "გაგრძელება",
+            "en": "Continue"
+        },
+        "back": {
+            "ka": "უკან დაბრუნება",
+            "en": "Go Back"
+        },
+        "newOrder": {
+            "ka": "ახალი შეკვეთა",
+            "en": "New Order"
+        },
+        "copyText": {
+            "ka": "ტექსტის კოპირება",
+            "en": "Copy Text"
+        },
+        "copied": {
+            "ka": "კოპირებულია!",
+            "en": "Copied!"
+        },
+        "send": {
+            "ka": "გაგზავნა",
+            "en": "Send"
+        },
+        "apply": {
+            "ka": "გამოყენება",
+            "en": "Apply"
+        },
+        "clear": {
+            "ka": "გასუფთავება",
+            "en": "Clear"
+        },
+        "filters": {
+            "ka": "ფილტრები",
+            "en": "Filters"
+        },
+        "sort": {
+            "ka": "სორტირება",
+            "en": "Sort by"
+        },
+        "sortDefault": {
+            "ka": "სტანდარტული",
+            "en": "Default"
+        },
+        "sortPriceAsc": {
+            "ka": "ფასი: დაბლიდან მაღლა",
+            "en": "Price: Low to High"
+        },
+        "sortPriceDesc": {
+            "ka": "ფასი: მაღლიდან დაბლა",
+            "en": "Price: High to Low"
+        },
+        "sortNameAsc": {
+            "ka": "სახელი: ა-ჲ",
+            "en": "Name: A-Z"
+        }
+    },
+    "home": {
+        "hero_title": {
+            "ka": "განათავსე ლუქსი მილილიტრებში",
+            "en": "Bottle Luxury by the Milliliter"
+        },
+        "hero_subtitle": {
+            "ka": "ორიგინალური ლუქს-კლასის სუნამოები, დაყოფილი ხელმისაწვდომ ზომებად.",
+            "en": "Original luxury-class perfumes, divided into accessible sizes."
+        },
+        "hero_button": {
+            "ka": "იპოვე შენი სურნელი",
+            "en": "Find Your Scent"
+        }
+    },
+    "products": {
+        "page_title": {
+            "ka": "ყველა პროდუქტი",
+            "en": "All Products"
+        },
+        "filter_brand": {
+            "ka": "ბრენდი",
+            "en": "Brand"
+        },
+        "filter_notes": {
+            "ka": "ნოტები",
+            "en": "Scent Notes"
+        },
+        "filter_size": {
+            "ka": "ზომა (მლ)",
+            "en": "Size (ml)"
+        },
+        "note_woody": {
+            "ka": "ხის",
+            "en": "Woody"
+        },
+        "note_fresh": {
+            "ka": "ფრეში",
+            "en": "Fresh"
+        },
+        "note_sweet": {
+            "ka": "ტკბილი",
+            "en": "Sweet"
+        },
+        "note_spicy": {
+            "ka": "ცხარე",
+            "en": "Spicy"
+        }
+    },
+    "checkout": {
+        "page_title": {
+            "ka": "შეკვეთა",
+            "en": "Checkout"
+        },
+        "your_order": {
+            "ka": "თქვენი შეკვეთა",
+            "en": "Your Order"
+        },
+        "empty_cart": {
+            "ka": "კალათა ცარიელია",
+            "en": "Your cart is empty"
+        },
+        "subtotal": {
+            "ka": "ჯამი",
+            "en": "Subtotal"
+        },
+        "delivery": {
+            "ka": "მიწოდება",
+            "en": "Delivery"
+        },
+        "total": {
+            "ka": "სულ",
+            "en": "Total"
+        },
+        "delivery_tbd": {
+            "ka": "TBD (ქალაქის მიხედვით)",
+            "en": "TBD (based on city)"
+        },
+        "important_note": {
+            "ka": "მნიშვნელოვანი: შეკვეთის დასრულების შემდეგ, მიუთითეთ შეკვეთის კოდი გადარიცხვის დანიშნულებაში.",
+            "en": "Important: After completing your order, please specify the order code in the transfer description."
+        },
+        "step1_title": {
+            "ka": "მიწოდების ინფორმაცია",
+            "en": "Delivery Information"
+        },
+        "step2_title": {
+            "ka": "შეკვეთის დასრულება",
+            "en": "Complete Order"
+        },
+        "full_name": {
+            "ka": "სახელი და გვარი *",
+            "en": "Full Name *"
+        },
+        "phone": {
+            "ka": "ტელეფონის ნომერი *",
+            "en": "Phone Number *"
+        },
+        "city": {
+            "ka": "ქალაქი *",
+            "en": "City *"
+        },
+        "select_city": {
+            "ka": "აირჩიეთ ქალაქი",
+            "en": "Select a city"
+        },
+        "address": {
+            "ka": "მისამართი *",
+            "en": "Address *"
+        },
+        "notes": {
+            "ka": "დამატებითი შენიშვნები (არასავალდებულო)",
+            "en": "Additional Notes (optional)"
+        },
+        "delivery_details": {
+            "ka": "მიწოდების დეტალები",
+            "en": "Delivery Details"
+        },
+        "order_summary": {
+            "ka": "შეკვეთის რეზიუმე",
+            "en": "Order Summary"
+        },
+        "order_code": {
+            "ka": "შეკვეთის კოდი",
+            "en": "Order Code"
+        },
+        "order_code_note": {
+            "ka": "გთხოვთ, გადარიცხვის დანიშნულებაში მიუთითოთ ეს კოდი.",
+            "en": "Please specify this code in the transfer description."
+        },
+        "select_method": {
+            "ka": "აირჩიეთ შეკვეთის გაგზავნის მეთოდი",
+            "en": "Select Order Delivery Method"
+        },
+        "method_subtitle": {
+            "ka": "შეკვეთის დასასრულებლად, გადახედეთ ინფორმაციას და გაგზავნეთ შერჩეულ პლატფორმაზე.",
+            "en": "To complete your order, review the information and send it via your chosen platform."
+        },
+        "order_text": {
+            "ka": "შეკვეთის ტექსტი:",
+            "en": "Order Text:"
+        },
+        "whatsapp": {
+            "ka": "WhatsApp",
+            "en": "WhatsApp"
+        },
+        "facebook": {
+            "ka": "Facebook",
+            "en": "Facebook"
+        },
+        "instagram": {
+            "ka": "Instagram",
+            "en": "Instagram"
+        },
+        "send_via": {
+            "ka": "გაგზავნა",
+            "en": "Send via"
+        },
+        "whatsapp_desc": {
+            "ka": "გაგზავნა WhatsApp-ზე",
+            "en": "Send via WhatsApp"
+        },
+        "facebook_desc": {
+            "ka": "გაგზავნა Facebook Messenger-ზე",
+            "en": "Send via Facebook Messenger"
+        },
+        "instagram_desc": {
+            "ka": "გაგზავნა Instagram Direct-ზე",
+            "en": "Send via Instagram Direct"
+        }
+    },
+    "cities": {
+        "tbilisi": {
+            "ka": "თბილისი",
+            "en": "Tbilisi"
+        },
+        "batumi": {
+            "ka": "ბათუმი",
+            "en": "Batumi"
+        },
+        "kutaisi": {
+            "ka": "ქუთაისი",
+            "en": "Kutaisi"
+        },
+        "rustavi": {
+            "ka": "რუსთავი",
+            "en": "Rustavi"
+        },
+        "gori": {
+            "ka": "გორი",
+            "en": "Gori"
+        },
+        "zugdidi": {
+            "ka": "ზუგდიდი",
+            "en": "Zugdidi"
+        },
+        "poti": {
+            "ka": "ფოთი",
+            "en": "Poti"
+        },
+        "akhaltsikhe": {
+            "ka": "ახალციხე",
+            "en": "Akhaltsikhe"
+        },
+        "other": {
+            "ka": "სხვა",
+            "en": "Other"
+        }
+    },
+    "order_message": {
+        "order": {
+            "ka": "შეკვეთა",
+            "en": "Order"
+        },
+        "reservation": {
+            "ka": "რეზერვი: 6 საათი",
+            "en": "Reservation: 6 hours"
+        },
+        "customer": {
+            "ka": "მომხმარებელი",
+            "en": "Customer"
+        },
+        "name": {
+            "ka": "სახელი/გვარი",
+            "en": "Name"
+        },
+        "phone_label": {
+            "ka": "ტელ",
+            "en": "Phone"
+        },
+        "city_label": {
+            "ka": "ქალაქი",
+            "en": "City"
+        },
+        "address_label": {
+            "ka": "მისამართი",
+            "en": "Address"
+        },
+        "products": {
+            "ka": "პროდუქტები",
+            "en": "Products"
+        },
+        "subtotal_label": {
+            "ka": "ჯამი",
+            "en": "Subtotal"
+        },
+        "delivery_label": {
+            "ka": "მიწოდება",
+            "en": "Delivery"
+        },
+        "total_label": {
+            "ka": "სულ",
+            "en": "Total"
+        },
+        "code_note": {
+            "ka": "გთხოვთ, გადარიცხვაში დანიშნულებაში მიუთითეთ შეკვეთის კოდი:",
+            "en": "Please specify the order code in the transfer description:"
+        }
+    }
+}

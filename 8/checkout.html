@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DalaParfum — Checkout</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <a class="brand" href="index.html">
+                    <div class="brand-badge"></div>
+                    <div>DalaParfum</div>
+                </a>
+
+                <nav class="navlinks">
+                    <a data-nav href="index.html" data-i18n="nav_home"></a>
+                    <a data-nav href="products.html" data-i18n="nav_products"></a>
+                    <a data-nav href="faq.html" data-i18n="nav_faq"></a>
+                    <a data-nav href="checkout.html" data-i18n="nav_checkout"></a>
+                </nav>
+
+                <div class="actions">
+                    <button class="pill" type="button" data-lang-toggle>EN</button>
+                    <button class="pill" type="button" data-theme-toggle>🌓</button>
+                    <button class="pill" type="button" data-open-cart>
+                        <span data-i18n="cart"></span>
+                        <span class="badge" data-cart-badge style="display:none">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="grid" style="grid-template-columns: 1fr 1fr; gap:16px">
+            <div class="card">
+                <div style="font-weight:900; font-size:22px" data-i18n="checkout_title"></div>
+                <div class="hr"></div>
+
+                <div class="label" data-i18n="full_name"></div>
+                <input class="input" id="fullName" />
+
+                <div class="label" data-i18n="phone"></div>
+                <input class="input" id="phone" />
+
+                <div class="label" data-i18n="city"></div>
+                <input class="input" id="city" />
+
+                <div class="label" data-i18n="address"></div>
+                <input class="input" id="address" />
+
+                <div style="height:14px"></div>
+                <button class="btn primary" id="placeOrder" data-i18n="place_order"></button>
+
+                <div style="height:12px"></div>
+                <div class="small">This is a demo checkout (no payment yet).</div>
+            </div>
+
+            <div class="card">
+                <div style="font-weight:900; font-size:18px" data-i18n="cart"></div>
+                <div class="hr"></div>
+                <div id="summary"></div>
+                <div class="hr"></div>
+                <div class="row" style="justify-content:space-between">
+                    <div class="kicker" data-i18n="subtotal"></div>
+                    <div style="font-weight:900" id="sumTotal">0</div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <a class="btn" href="products.html" data-i18n="continue_shopping"></a>
+        </footer>
+    </main>
+
+    <!-- CART DRAWER -->
+    <div class="drawer" data-cart-drawer>
+        <div class="drawer-panel">
+            <div class="drawer-head">
+                <div style="font-weight:800" data-i18n="cart"></div>
+                <button class="pill" type="button" data-close-cart>×</button>
+            </div>
+            <div class="drawer-body" data-cart-body></div>
+            <div class="total">
+                <div class="kicker" data-i18n="subtotal"></div>
+                <div style="font-weight:800" data-cart-subtotal>0</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/pages/checkout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ka" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DalaParfum — კოლექცია</title>
+    <meta name="description"
+        content="DalaParfum კოლექცია — 3ml/5ml/10ml. მიწოდება საქართველოში. გადახდა ადგილზე ან საბანკო გადარიცხვით." />
+
+    <meta property="og:site_name" content="DalaParfum" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DalaParfum" />
+    <meta property="og:description" content="Original branded fragrances in 3ml/5ml/10ml sizes. Delivery in Georgia." />
+    <meta property="og:image" content="assets/images/og/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="page page--shop" data-page="shop">
+    <header class="header">
+        <div class="l-container header__inner">
+            <a class="header__brand" href="index.html" aria-label="DalaParfum Home">
+                <span class="header__logo" aria-hidden="true"></span>
+                <span class="header__title">DalaParfum</span>
+            </a>
+
+            <nav class="header__nav" aria-label="Primary">
+                <a class="header__link" href="index.html" data-i18n="nav.home">მთავარი</a>
+                <a class="header__link header__link--active" href="shop.html" data-i18n="nav.shop">კოლექცია</a>
+                <a class="header__link" href="about.html" data-i18n="nav.about">ჩვენ შესახებ</a>
+                <a class="header__link" href="contact.html" data-i18n="nav.contact">კონტაქტი</a>
+            </nav>
+
+            <div class="header__controls">
+                <div class="toggle" aria-label="Language toggle">
+                    <button class="toggle__btn toggle__btn--active" type="button" data-lang="ka">KA</button>
+                    <button class="toggle__btn" type="button" data-lang="en">EN</button>
+                </div>
+
+                <div class="toggle" aria-label="Theme toggle">
+                    <button class="toggle__btn toggle__btn--active" type="button" data-theme="dark">Dark</button>
+                    <button class="toggle__btn" type="button" data-theme="light">Light</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="page-head l-section">
+            <div class="l-container">
+                <h1 class="page-head__title" data-i18n="shop.title">კოლექცია</h1>
+                <p class="page-head__subtitle" data-i18n="shop.subtitle">
+                    აირჩიეთ სუნამო და გადადით დეტალებზე ზომისა და ფასის შესარჩევად.
+                </p>
+
+                <div class="shop-controls" aria-label="Shop controls">
+                    <div class="shop-controls__filters" role="tablist" aria-label="Filters">
+                        <button class="btn btn--ghost shop-controls__filter shop-controls__filter--active" type="button"
+                            data-filter="all" data-i18n="shop.filter.all">ყველა</button>
+                        <button class="btn btn--ghost shop-controls__filter" type="button" data-filter="men"
+                            data-i18n="shop.filter.men">მამაკაცისთვის</button>
+                        <button class="btn btn--ghost shop-controls__filter" type="button" data-filter="women"
+                            data-i18n="shop.filter.women">ქალისთვის</button>
+                    </div>
+
+                    <div class="shop-controls__search field">
+                        <label class="field__label" for="shop-search" data-i18n="shop.search.placeholder">ძიება (მაგ:
+                            Dior, Sauvage)</label>
+                        <input class="field__control" id="shop-search" name="q" type="search" placeholder="Search..."
+                            data-i18n-placeholder="shop.search.placeholder" />
+                    </div>
+                </div>
+
+                <p class="shop-note">
+                    გადახდა: ადგილზე ან საბანკო გადარიცხვით • ვალუტა: GEL
+                </p>
+            </div>
+        </section>
+
+        <section class="l-section">
+            <div class="l-container">
+                <!-- Static placeholders now; Phase 4 renders from JS data -->
+                <div class="grid grid--products">
+                    <article class="card product-card">
+                        <a class="product-card__link" href="product.html?id=dior-sauvage" aria-label="Dior Sauvage">
+                            <div class="product-card__media" aria-hidden="true"></div>
+                            <div class="card__inner">
+                                <h3 class="product-card__title">Dior Sauvage</h3>
+                                <p class="product-card__meta">მამაკაცისთვის</p>
+                                <span class="btn btn--primary btn--block" data-i18n="cta.viewDetails">დეტალურად</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="card product-card">
+                        <a class="product-card__link" href="product.html?id=paco-1-million"
+                            aria-label="Paco Rabanne 1 Million">
+                            <div class="product-card__media" aria-hidden="true"></div>
+                            <div class="card__inner">
+                                <h3 class="product-card__title">Paco Rabanne 1 Million</h3>
+                                <p class="product-card__meta">მამაკაცისთვის</p>
+                                <span class="btn btn--primary btn--block" data-i18n="cta.viewDetails">დეტალურად</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="card product-card">
+                        <a class="product-card__link" href="product.html?id=armani-acqua-di-gioia"
+                            aria-label="Giorgio Armani Acqua di Gioia">
+                            <div class="product-card__media" aria-hidden="true"></div>
+                            <div class="card__inner">
+                                <h3 class="product-card__title">Giorgio Armani Acqua di Gioia</h3>
+                                <p class="product-card__meta">ქალისთვის</p>
+                                <span class="btn btn--primary btn--block" data-i18n="cta.viewDetails">დეტალურად</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="card product-card">
+                        <a class="product-card__link" href="product.html?id=ch-212-sexy"
+                            aria-label="Carolina Herrera 212 Sexy">
+                            <div class="product-card__media" aria-hidden="true"></div>
+                            <div class="card__inner">
+                                <h3 class="product-card__title">Carolina Herrera 212 Sexy</h3>
+                                <p class="product-card__meta">ქალისთვის</p>
+                                <span class="btn btn--primary btn--block" data-i18n="cta.viewDetails">დეტალურად</span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="l-container footer__inner">
+            <div class="footer__row">
+                <div class="footer__links">
+                    <a class="footer__link" href="https://www.instagram.com/dalaparfum" target="_blank"
+                        rel="noreferrer">Instagram</a>
+                    <a class="footer__link" href="https://www.tiktok.com/@dalaparfum" target="_blank"
+                        rel="noreferrer">TikTok</a>
+                    <a class="footer__link" href="https://www.facebook.com/profile.php?id=61575330254256"
+                        target="_blank" rel="noreferrer">Facebook</a>
+                </div>
+
+                <div class="footer__meta">
+                    © <span>DalaParfum</span> • Georgia • GEL • COD / Bank transfer
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phase 4 -->
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

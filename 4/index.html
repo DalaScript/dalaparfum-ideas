@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ka" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DalaParfum - ორიგინალური სუნამოები მილილიტრებად</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:300,400,500,600" rel="stylesheet" />
+</head>
+
+<body class="page">
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header__container">
+            <!-- Logo -->
+            <a href="./index.html" class="logo header__logo">DalaParfum</a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav header__nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="./index.html" data-key="common.home">მთავარი</a>
+                    </li>
+                    <li class="nav__item"><a class="nav__link" href="./products.html"
+                            data-key="common.products">პროდუქტები</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#" data-key="common.contact">კონტაქტი</a></li>
+                </ul>
+            </nav>
+
+            <!-- Controls (Theme, Language, Cart) -->
+            <div class="controls header__controls">
+                <!-- Language Switcher -->
+                <div class="language-switcher controls__item">
+                    <button class="language-switcher__btn" id="langToggle" aria-label="Change language">
+                        <span class="language-switcher__text" data-lang="ka">GE</span>
+                        <span class="language-switcher__text" data-lang="en">EN</span>
+                    </button>
+                </div>
+
+                <!-- Theme Switcher -->
+                <div class="theme-switcher controls__item">
+                    <button class="theme-switcher__btn" id="themeToggle" aria-label="Toggle dark mode">
+                        <svg class="theme-switcher__icon theme-switcher__icon--sun" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                        <svg class="theme-switcher__icon theme-switcher__icon--moon" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Cart Icon -->
+                <div class="cart controls__item">
+                    <a href="./checkout.html" class="cart__link" aria-label="Shopping cart">
+                        <svg class="cart__icon" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor">
+                            <circle cx="9" cy="21" r="1" />
+                            <circle cx="20" cy="21" r="1" />
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                        </svg>
+                        <span class="cart__count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <section class="hero">
+            <div class="container hero__container">
+                <h1 class="hero__title" data-key="home.hero_title">განათავსე ლუქსი მილილიტრებში</h1>
+                <p class="hero__subtitle" data-key="home.hero_subtitle">ორიგინალური ლუქს-კლასის სუნამოები, დაყოფილი
+                    ხელმისაწვდომ ზომებად.</p>
+                <a href="./products.html" class="btn btn--primary hero__btn" data-key="home.hero_button">იპოვე შენი
+                    სურნელი</a>
+            </div>
+        </section>
+        <!-- More sections will go here later -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__copyright">&copy; <span id="currentYear">2024</span> DalaParfum. <span
+                    data-key="site.copyright">ყველა უფლება დაცულია.</span></p>
+            <div class="footer__social">
+                <a href="#" class="footer__social-link" data-key="checkout.whatsapp">WhatsApp</a>
+                <a href="#" class="footer__social-link" data-key="checkout.facebook">Facebook</a>
+                <a href="#" class="footer__social-link" data-key="checkout.instagram">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="./js/theme-switcher.js"></script>
+    <script src="./js/language-switcher.js"></script>
+    <script src="./js/cart.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/lang-detection.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+@use "./variables" as v;
+
+/* =========================================
+   Abstracts: Mixins
+   ========================================= */
+
+@mixin mq($bp) {
+    @if $bp ==sm {
+        @media (min-width: v.$bp-sm) {
+            @content;
+        }
+    }
+
+    @else if $bp ==md {
+        @media (min-width: v.$bp-md) {
+            @content;
+        }
+    }
+
+    @else if $bp ==lg {
+        @media (min-width: v.$bp-lg) {
+            @content;
+        }
+    }
+
+    @else if $bp ==xl {
+        @media (min-width: v.$bp-xl) {
+            @content;
+        }
+    }
+}
+
+/* Accessible focus ring consistent with premium UI */
+@mixin focus-ring {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
+}

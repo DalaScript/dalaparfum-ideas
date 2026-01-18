@@ -1,0 +1,36 @@
+@use "../abstracts/mixins" as m;
+
+/* =========================================
+   Component: Toggle (language/theme)
+   ========================================= */
+
+.toggle {
+    display: inline-flex;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.toggle__btn {
+    padding: 10px 12px;
+    font-size: var(--text-xs);
+    font-weight: 700;
+    color: var(--color-text-muted);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.toggle__btn:hover {
+    color: var(--color-text);
+}
+
+.toggle__btn:focus-visible {
+    @include m.focus-ring;
+}
+
+.toggle__btn--active {
+    color: var(--color-text);
+    background: color-mix(in srgb, var(--color-surface-2) 75%, transparent);
+}

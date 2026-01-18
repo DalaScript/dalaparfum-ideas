@@ -1,0 +1,36 @@
+@use '../base/variables' as *;
+
+.btn {
+    border: 1px solid $border;
+    background: transparent;
+    color: $text;
+    border-radius: 999px;
+    padding: 10px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform .05s ease, background .2s ease, border-color .2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    user-select: none;
+
+    &:active {
+        transform: translateY(1px);
+    }
+
+    &--ghost {
+        background: color-mix(in srgb, $panel 65%, transparent);
+    }
+
+    &--primary {
+        background: $accent;
+        border-color: transparent;
+        color: #0B1020;
+        font-weight: 650;
+    }
+
+    html[data-theme="light"] &--primary {
+        color: #ffffff;
+    }
+}

@@ -1,0 +1,19 @@
+dala-perfume-store/
+  index.html
+  products.html
+  product.html
+  faq.html
+  checkout.html
+
+  assets/
+    css/
+      styles.css
+    js/
+      data.js
+      core.js
+      pages/
+        home.js
+        products.js
+        product.js
+        faq.js
+        checkout.js

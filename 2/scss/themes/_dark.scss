@@ -1,0 +1,35 @@
+/* =========================================
+   Theme: Dark (default)
+   Deep Navy + Silver
+   ========================================= */
+
+:root[data-theme="dark"] {
+    /* Core */
+    --color-bg: #071826;
+    /* deep navy */
+    --color-surface: #0B2234;
+    /* elevated surfaces */
+    --color-surface-2: #0E2A40;
+    /* subtle variation */
+    --color-border: #17364D;
+
+    /* Text */
+    --color-text: #EAF1F7;
+    --color-text-muted: #B7C6D3;
+
+    /* Accents (silver) */
+    --color-accent: #BFC7D1;
+    --color-accent-strong: #D7DEE7;
+
+    /* Functional */
+    --color-link: #D7DEE7;
+    --color-danger: #FF6B6B;
+    --color-success: #4CD4A0;
+
+    /* Focus */
+    --color-focus: #D7DEE7;
+
+    /* Shadows */
+    --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.22);
+    --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.28);
+}

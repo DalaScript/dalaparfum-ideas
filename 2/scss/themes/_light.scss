@@ -1,0 +1,26 @@
+/* =========================================
+   Theme: Light
+   ========================================= */
+
+:root[data-theme="light"] {
+    --color-bg: #F6F8FB;
+    --color-surface: #FFFFFF;
+    --color-surface-2: #F0F4F8;
+    --color-border: #D7DEE7;
+
+    --color-text: #0B1220;
+    --color-text-muted: #44566B;
+
+    --color-accent: #071826;
+    /* navy becomes accent in light mode */
+    --color-accent-strong: #0B2234;
+
+    --color-link: #071826;
+    --color-danger: #D64545;
+    --color-success: #168A63;
+
+    --color-focus: #071826;
+
+    --shadow-sm: 0 6px 18px rgba(17, 24, 39, 0.08);
+    --shadow-md: 0 12px 30px rgba(17, 24, 39, 0.12);
+}

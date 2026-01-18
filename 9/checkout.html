@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DalaParfum — Checkout</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <div id="headerMount"></div>
+
+    <main class="main">
+        <div class="container">
+            <nav class="breadcrumb" id="breadcrumb"></nav>
+
+            <div class="grid cols-2">
+                <section class="card card__pad">
+                    <h1 style="margin:0 0 6px" data-i18n="checkout_title">Checkout</h1>
+                    <p class="muted" style="margin:0 0 14px" data-i18n="checkout_lead">Review cart...</p>
+
+                    <div id="cartEmpty" class="notice" hidden>
+                        <strong data-i18n="cart_empty">Your cart is empty.</strong>
+                        <div style="margin-top:10px"><a class="btn" href="shop.html">Go to shop</a></div>
+                    </div>
+
+                    <div id="cartWrap">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th data-i18n="cart_item">Item</th>
+                                    <th data-i18n="cart_size">Size</th>
+                                    <th data-i18n="cart_qty">Qty</th>
+                                    <th data-i18n="cart_price">Price</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cartRows"></tbody>
+                        </table>
+
+                        <div style="display:flex; justify-content:space-between; margin-top:12px">
+                            <strong data-i18n="cart_total">Total</strong>
+                            <strong id="total"></strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="card card__pad">
+                    <h2 style="margin:0 0 12px">Delivery details</h2>
+
+                    <div class="grid cols-2">
+                        <input class="input" id="fullName" data-i18n-placeholder="form_name" placeholder="Full name" />
+                        <input class="input" id="phone" data-i18n-placeholder="form_phone" placeholder="Phone" />
+                    </div>
+
+                    <div class="grid cols-2" style="margin-top:10px">
+                        <input class="input" id="city" data-i18n-placeholder="form_city" placeholder="City" />
+                        <input class="input" id="address" data-i18n-placeholder="form_address" placeholder="Address" />
+                    </div>
+
+                    <textarea class="input" id="note" rows="4" style="margin-top:10px" data-i18n-placeholder="form_note"
+                        placeholder="Order note (optional)"></textarea>
+
+                    <div style="margin-top:14px; display:flex; justify-content:flex-end">
+                        <button class="btn primary" id="placeOrder" type="button" data-i18n="place_order">Place
+                            order</button>
+                    </div>
+
+                    <p class="muted" style="margin:12px 0 0; font-size:13px">
+                        Tip: after placing order, contact us via Instagram/TikTok/Facebook to confirm payment and
+                        delivery.
+                    </p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <div id="footerMount"></div>
+
+    <div class="modal" id="modal" hidden>
+        <div class="modal__box">
+            <h3 id="modalTitle" style="margin:0 0 8px"></h3>
+            <p id="modalBody" class="muted" style="margin:0"></p>
+            <div class="modal__actions">
+                <a class="btn" href="shop.html">Continue shopping</a>
+                <button class="btn primary" id="closeModal" type="button">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/checkout.js"></script>
+</body>
+
+</html>

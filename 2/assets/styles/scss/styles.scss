@@ -1,0 +1,8 @@
+// base 
+@use './base/variables' as *;
+@use './base/reset';
+@use './base/globals';
+
+// components
+@use './components/header';
+@use './components/btn';

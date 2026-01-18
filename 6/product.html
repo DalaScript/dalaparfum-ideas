@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Rose | Éclat Perfumes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Base Styles - Same as main page */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #8a6d3b;
+            --secondary: #d4b483;
+            --dark: #1a1a1a;
+            --light: #f8f5f0;
+            --gray: #eaeaea;
+            --text: #333333;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 1px;
+            background-color: var(--primary);
+        }
+
+        /* Header - Same as main page */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: var(--primary);
+        }
+
+        .logo span {
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--primary);
+            transition: width 0.3s;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .header-icons {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-icons i {
+            margin-left: 20px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .header-icons i:hover {
+            color: var(--primary);
+        }
+
+        .cart-count {
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 0.7rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: -8px;
+            right: -8px;
+        }
+
+        .cart-icon {
+            position: relative;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            padding: 20px 0;
+            margin-top: 80px;
+            background-color: white;
+            border-bottom: 1px solid var(--gray);
+        }
+
+        .breadcrumb-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .breadcrumb a {
+            color: #777;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary);
+        }
+
+        .breadcrumb span {
+            margin: 0 10px;
+            color: #aaa;
+            font-size: 0.8rem;
+        }
+
+        .breadcrumb .current {
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        /* Product Detail */
+        .product-detail {
+            padding: 60px 0;
+            background-color: white;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        /* Product Images */
+        .product-images {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-image {
+            width: 100%;
+            height: 500px;
+            background-color: var(--light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .main-image img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+        }
+
+        .thumbnail-images {
+            display: flex;
+            gap: 15px;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            background-color: var(--light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .thumbnail.active {
+            border-color: var(--primary);
+        }
+
+        .thumbnail:hover {
+            border-color: var(--primary);
+        }
+
+        .thumbnail img {
+            max-width: 70%;
+            max-height: 70%;
+            object-fit: contain;
+        }
+
+        /* Product Info */
+        .product-category {
+            font-size: 0.85rem;
+            color: var(--primary);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .product-title {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 15px;
+            color: var(--dark);
+            letter-spacing: 1px;
+        }
+
+        .product-price {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .product-rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-right: 10px;
+        }
+
+        .rating-count {
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        .product-description {
+            margin-bottom: 30px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* Product Features */
+        .product-features {
+            margin-bottom: 30px;
+        }
+
+        .feature {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .feature i {
+            color: var(--primary);
+            margin-right: 10px;
+            width: 20px;
+        }
+
+        /* Product Actions */
+        .product-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .qty-btn {
+            background: none;
+            border: none;
+            width: 40px;
+            height: 45px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: #666;
+            transition: background-color 0.3s;
+        }
+
+        .qty-btn:hover {
+            background-color: #f5f5f5;
+        }
+
+        .quantity {
+            width: 50px;
+            text-align: center;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 30px;
+            background-color: transparent;
+            color: var(--dark);
+            border: 1px solid var(--dark);
+            letter-spacing: 1.5px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background-color: var(--dark);
+            color: white;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            color: white;
+            flex: 1;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--secondary);
+            border-color: var(--secondary);
+            color: var(--dark);
+        }
+
+        .btn-outline {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn i {
+            margin-right: 8px;
+        }
+
+        /* Product Tabs */
+        .product-tabs {
+            margin-top: 60px;
+        }
+
+        .tabs-header {
+            display: flex;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            position: relative;
+            color: #666;
+            transition: color 0.3s;
+        }
+
+        .tab-btn.active {
+            color: var(--primary);
+        }
+
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .tab-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+            color: var(--dark);
+        }
+
+        .tab-content p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .specs-table tr {
+            border-bottom: 1px solid #eee;
+        }
+
+        .specs-table td {
+            padding: 15px 10px;
+        }
+
+        .specs-table td:first-child {
+            font-weight: 500;
+            width: 30%;
+            color: var(--dark);
+        }
+
+        /* Reviews */
+        .review {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .review-author {
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .review-date {
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        .review-rating {
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+
+        /* Related Products */
+        .related-products {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-img {
+            height: 250px;
+            background-color: var(--gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-img img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+            transition: transform 0.5s;
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-name {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .add-to-cart {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+
+        .add-to-cart:hover {
+            background-color: var(--secondary);
+        }
+
+        /* Footer - Same as main page */
+        footer {
+            background-color: var(--dark);
+            color: #aaa;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h3 {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .footer-col p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            transition: color 0.3s;
+        }
+
+        .footer-col ul li a:hover {
+            color: var(--secondary);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            background-color: #333;
+            border: none;
+            color: white;
+        }
+
+        .newsletter-form button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 0 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background-color: var(--secondary);
+        }
+
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #333;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--primary);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .product-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .main-image {
+                height: 400px;
+            }
+
+            .product-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .product-title {
+                font-size: 1.8rem;
+            }
+
+            .product-actions {
+                flex-direction: column;
+            }
+
+            .tabs-header {
+                flex-wrap: wrap;
+            }
+
+            .tab-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">É<span>clat</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#products">Perfumes</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-user"></i>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container breadcrumb-container">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="index.html#products">Perfumes</a>
+            <span>/</span>
+            <a href="#" class="current">Midnight Rose</a>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container product-container">
+            <!-- Product Images -->
+            <div class="product-images">
+                <div class="main-image" id="main-image">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                        alt="Midnight Rose Perfume" id="current-image">
+                </div>
+                <div class="thumbnail-images">
+                    <div class="thumbnail active"
+                        data-image="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                            alt="Perfume Front">
+                    </div>
+                    <div class="thumbnail"
+                        data-image="https://images.unsplash.com/photo-1590736969954-7054d3a1f2e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80">
+                        <img src="https://images.unsplash.com/photo-1590736969954-7054d3a1f2e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                            alt="Perfume Side">
+                    </div>
+                    <div class="thumbnail"
+                        data-image="https://images.unsplash.com/photo-1590736969954-7054d3a1f2e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80">
+                        <img src="https://images.unsplash.com/photo-1590736969954-7054d3a1f2e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                            alt="Perfume Details">
+                    </div>
+                    <div class="thumbnail"
+                        data-image="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80"
+                            alt="Perfume Box">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <div class="product-category">Women's Fragrance</div>
+                <h1 class="product-title">Midnight Rose</h1>
+
+                <div class="product-price">$89.99</div>
+
+                <div class="product-rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="rating-count">(128 reviews)</div>
+                </div>
+
+                <div class="product-description">
+                    <p>A captivating blend of midnight rose, jasmine, and sandalwood that evokes the mystery and romance
+                        of a moonlit garden. This luxurious fragrance opens with fresh bergamot and blackcurrant,
+                        leading to a heart of Bulgarian rose and Egyptian jasmine, resting on a warm base of sandalwood,
+                        musk, and amber.</p>
+                    <p>Perfect for evening occasions and special events, Midnight Rose leaves a lasting impression of
+                        elegance and sophistication.</p>
+                </div>
+
+                <div class="product-features">
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Long-lasting fragrance (8-10 hours)</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Eau de Parfum concentration</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>100ml / 3.4 fl oz</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Alcohol-free formula</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Cruelty-free & vegan</span>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <div class="quantity-selector">
+                        <button class="qty-btn" id="decrease-qty">-</button>
+                        <span class="quantity" id="quantity">1</span>
+                        <button class="qty-btn" id="increase-qty">+</button>
+                    </div>
+
+                    <button class="btn btn-primary" id="add-to-cart">
+                        <i class="fas fa-shopping-bag"></i> Add to Cart
+                    </button>
+
+                    <button class="btn btn-outline" id="wishlist">
+                        <i class="far fa-heart"></i> Add to Wishlist
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Tabs -->
+        <div class="container product-tabs">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="description">Description</button>
+                <button class="tab-btn" data-tab="specifications">Specifications</button>
+                <button class="tab-btn" data-tab="ingredients">Ingredients</button>
+                <button class="tab-btn" data-tab="reviews">Reviews (128)</button>
+            </div>
+
+            <div class="tab-content active" id="description">
+                <h3>About Midnight Rose</h3>
+                <p>Midnight Rose is our signature women's fragrance that captures the essence of a romantic evening in a
+                    rose garden under the moonlight. Created by master perfumer Isabelle Laurent, this scent is a
+                    harmonious blend of rare ingredients from around the world.</p>
+
+                <p><strong>Top Notes:</strong> Bergamot, Blackcurrant, Pink Pepper</p>
+                <p><strong>Heart Notes:</strong> Bulgarian Rose, Egyptian Jasmine, Lily of the Valley</p>
+                <p><strong>Base Notes:</strong> Sandalwood, Musk, Amber, Vanilla</p>
+
+                <p>The fragrance opens with a fresh, citrusy burst that quickly gives way to the rich floral heart. As
+                    it dries down, the warm, woody base notes create a sensual trail that lingers for hours.</p>
+
+                <p>Midnight Rose comes in an elegant glass bottle with a gold rose emblem, presented in a luxurious gift
+                    box. Perfect for gifting or personal indulgence.</p>
+            </div>
+
+            <div class="tab-content" id="specifications">
+                <h3>Product Specifications</h3>
+                <table class="specs-table">
+                    <tr>
+                        <td>Fragrance Type</td>
+                        <td>Eau de Parfum</td>
+                    </tr>
+                    <tr>
+                        <td>Concentration</td>
+                        <td>15-20%</td>
+                    </tr>
+                    <tr>
+                        <td>Volume</td>
+                        <td>100ml / 3.4 fl oz</td>
+                    </tr>
+                    <tr>
+                        <td>Alcohol Content</td>
+                        <td>Alcohol-free</td>
+                    </tr>
+                    <tr>
+                        <td>Gender</td>
+                        <td>Women</td>
+                    </tr>
+                    <tr>
+                        <td>Season</td>
+                        <td>All seasons, ideal for evening wear</td>
+                    </tr>
+                    <tr>
+                        <td>Longevity</td>
+                        <td>8-10 hours</td>
+                    </tr>
+                    <tr>
+                        <td>Sillage</td>
+                        <td>Moderate to strong</td>
+                    </tr>
+                    <tr>
+                        <td>Made In</td>
+                        <td>France</td>
+                    </tr>
+                    <tr>
+                        <td>Vegan & Cruelty-free</td>
+                        <td>Yes</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="tab-content" id="ingredients">
+                <h3>Ingredients & Safety</h3>
+                <p><strong>Full Ingredients List:</strong> Aqua (Water), Parfum (Fragrance), Glycerin, Rosa Damascena
+                    Flower Water, Jasminum Officinale (Jasmine) Flower Extract, Santalum Album (Sandalwood) Oil, Citrus
+                    Bergamia (Bergamot) Peel Oil, Vanilla Planifolia Fruit Extract, Musk, Amber, Benzyl Alcohol, Benzoic
+                    Acid.</p>
+
+                <p><strong>Safety Information:</strong> For external use only. Avoid contact with eyes. Discontinue use
+                    if irritation occurs. Keep out of reach of children. Store in a cool, dry place away from direct
+                    sunlight.</p>
+
+                <p><strong>Allergens:</strong> Contains benzyl alcohol. May cause an allergic reaction in some
+                    individuals.</p>
+            </div>
+
+            <div class="tab-content" id="reviews">
+                <h3>Customer Reviews</h3>
+
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-author">Sophia Martinez</div>
+                        <div class="review-date">March 15, 2023</div>
+                    </div>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Absolutely in love with this fragrance! It lasts all day and I get compliments every time I wear
+                        it. The rose note is perfect - not too strong, just elegant and feminine."</p>
+                </div>
+
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-author">Emma Johnson</div>
+                        <div class="review-date">February 28, 2023</div>
+                    </div>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p>"Beautiful scent, but I wish it had a bit more sillage. The bottle is absolutely stunning though,
+                        and it makes a perfect gift."</p>
+                </div>
+
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-author">Olivia Chen</div>
+                        <div class="review-date">January 10, 2023</div>
+                    </div>
+                    <div class="review-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"This has become my signature scent. The sandalwood base makes it warm and cozy, perfect for
+                        evening dates. Will definitely repurchase!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <div class="section-title">
+                <h2>You May Also Like</h2>
+            </div>
+            <div class="products-grid">
+                <!-- Related products will be dynamically generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Éclat Perfumes</h3>
+                    <p>Discover luxury fragrances crafted with passion and precision. Experience the art of perfumery
+                        with our exclusive collection.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#products">Perfumes</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fragrance Avenue, Paris, France</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-8900</li>
+                        <li><i class="fas fa-envelope"></i> info@eclatperfumes.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates on new arrivals, exclusive offers, and fragrance tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Éclat Perfumes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Product data for related products
+        const relatedProducts = [
+            {
+                id: 2,
+                name: "Noir Essence",
+                category: "men",
+                price: 95.50,
+                image: "perfume2"
+            },
+            {
+                id: 4,
+                name: "Velvet Orchid",
+                category: "women",
+                price: 110.00,
+                image: "perfume4"
+            },
+            {
+                id: 7,
+                name: "White Jasmine",
+                category: "women",
+                price: 78.00,
+                image: "perfume7"
+            },
+            {
+                id: 6,
+                name: "Golden Amber",
+                category: "unisex",
+                price: 125.00,
+                image: "perfume6"
+            }
+        ];
+
+        // Shopping cart
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const cartCount = document.querySelector('.cart-count');
+        let quantity = 1;
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function () {
+            updateCartCount();
+            displayRelatedProducts();
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    if (this.getAttribute('href').startsWith('index.html#')) {
+                        e.preventDefault();
+                        window.location.href = this.getAttribute('href');
+                    }
+                });
+            });
+        });
+
+        // Thumbnail image switching
+        document.querySelectorAll('.thumbnail').forEach(thumb => {
+            thumb.addEventListener('click', function () {
+                // Remove active class from all thumbnails
+                document.querySelectorAll('.thumbnail').forEach(t => {
+                    t.classList.remove('active');
+                });
+
+                // Add active class to clicked thumbnail
+                this.classList.add('active');
+
+                // Change main image
+                const imageUrl = this.getAttribute('data-image');
+                document.getElementById('current-image').src = imageUrl;
+            });
+        });
+
+        // Quantity controls
+        document.getElementById('increase-qty').addEventListener('click', function () {
+            quantity++;
+            document.getElementById('quantity').textContent = quantity;
+        });
+
+        document.getElementById('decrease-qty').addEventListener('click', function () {
+            if (quantity > 1) {
+                quantity--;
+                document.getElementById('quantity').textContent = quantity;
+            }
+        });
+
+        // Add to cart
+        document.getElementById('add-to-cart').addEventListener('click', function () {
+            const product = {
+                id: 1,
+                name: "Midnight Rose",
+                price: 89.99,
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80",
+                quantity: quantity
+            };
+
+            // Check if product already exists in cart
+            const existingItem = cart.find(item => item.id === product.id);
+
+            if (existingItem) {
+                existingItem.quantity += quantity;
+            } else {
+                cart.push(product);
+            }
+
+            // Update cart in localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            // Update UI
+            updateCartCount();
+
+            // Show confirmation
+            showNotification(`${product.name} (${quantity}) added to cart`);
+
+            // Reset quantity
+            quantity = 1;
+            document.getElementById('quantity').textContent = quantity;
+        });
+
+        // Wishlist button
+        document.getElementById('wishlist').addEventListener('click', function () {
+            showNotification('Midnight Rose added to your wishlist');
+        });
+
+        // Tab switching
+        document.querySelectorAll('.tab-btn').forEach(button => {
+            button.addEventListener('click', function () {
+                // Remove active class from all tabs
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+
+                // Add active class to clicked tab
+                this.classList.add('active');
+
+                // Show corresponding content
+                const tabId = this.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Display related products
+        function displayRelatedProducts() {
+            const productsContainer = document.querySelector('.products-grid');
+            productsContainer.innerHTML = '';
+
+            relatedProducts.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+
+                productCard.innerHTML = `
+                    <a href="product-${product.id}.html">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="${product.name}">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">${product.name}</h3>
+                            <div class="product-price">
+                                <div class="price">$${product.price.toFixed(2)}</div>
+                                <button class="add-to-cart" data-id="${product.id}">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                `;
+
+                productsContainer.appendChild(productCard);
+            });
+
+            // Add event listeners to "Add to Cart" buttons
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const productId = parseInt(this.getAttribute('data-id'));
+                    addRelatedToCart(productId);
+                });
+            });
+        }
+
+        // Add related product to cart
+        function addRelatedToCart(productId) {
+            const product = relatedProducts.find(p => p.id === productId);
+
+            if (!product) return;
+
+            const cartProduct = {
+                ...product,
+                quantity: 1
+            };
+
+            // Check if product already exists in cart
+            const existingItem = cart.find(item => item.id === productId);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push(cartProduct);
+            }
+
+            // Update cart in localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            // Update UI
+            updateCartCount();
+
+            // Show confirmation
+            showNotification(`${product.name} added to cart`);
+        }
+
+        // Update cart count in header
+        function updateCartCount() {
+            const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCount.textContent = totalItems;
+        }
+
+        // Show notification
+        function showNotification(message) {
+            // Create notification element
+            const notification = document.createElement('div');
+            notification.innerHTML = `
+                <div style="position: fixed; bottom: 20px; right: 20px; background-color: var(--primary); color: white; padding: 15px 25px; border-radius: 5px; z-index: 1002; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    ${message}
+                </div>
+            `;
+
+            document.body.appendChild(notification);
+
+            // Remove notification after 3 seconds
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+
+        // Newsletter form submission
+        document.querySelector('.newsletter-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const email = this.querySelector('input').value;
+
+            // In a real application, you would send this to a server
+            showNotification(`Thank you for subscribing with ${email}!`);
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
